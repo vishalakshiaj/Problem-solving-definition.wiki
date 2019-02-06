@@ -18,18 +18,16 @@ Designers:
 |6.|What should be the minimum size of the robot?|8 X 6 X 10 inches|Constraint| 
 |7.|Do you want the robot to play only particular tune?|yes|Constraint|
 |8.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
-|5.|Which type of music do you need?|classical and western musics.|Function|
-|6.|Do you want your robot to be remote controlled?|Yes|Function|
-|7.|what is the power source for the robot?|Battery|Constraint|
-|9.|Do you want your robot to change the songs on its own?|Yes|Function|
-|10.|How do you connect the external speakers to the robot?|Bluetooth|Function|
-|11.| Should it indicate the battery status?|red light blinks when battery is low,green light blinks when battery is full|Function|
+|9.|what is the power source for the robot?|Battery|Constraint|
+|10.|How many number of tunes you want the robot to play?|3-4|constraint|
+|11.|How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
+|12.|Which type of music do you need?|classical and western musics.|Function|
+|13.|Do you want your robot to be remote controlled?|Yes|Function|
+|14.|Do you want your robot to change the songs on its own?|Yes|Function|
+|15.|How do you connect the external speakers to the robot?|Bluetooth|Function|
+|16.| Should it indicate the battery status?|red light blinks when battery is low,green light blinks when battery is full|Function|
 
-|13.|14.|How many number of tunes you want the robot to play?|3-4|constraint|
-|15.|
-|16.|
-How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
-|
+
 
 ### Pair-wise Comparison Chart
 
