@@ -28,6 +28,7 @@ Designers:
 |16.|How much amount are you ready to spend?|It should be affordable.|Objective|
 
 ### Pair-wise Comparison Chart
+
 |Objective|Low cost|Portable|Duration of music|User friendly|Score|
 |-----|-----|----|----|---|
 |Low cost|***|1|0|1|2|
