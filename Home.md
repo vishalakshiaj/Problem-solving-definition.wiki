@@ -23,9 +23,9 @@ Designers:
 |11.|How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
 |12.|Which type of music do you need?|classical and western musics.|Function|
 |13.| How do you want your robot to be controlled?|Remote controlled|Function|
-|14.| How do you want your robot to change the songs ?|Automatically|Function|
+|14.| How should it indicate the completion of playlist?|Buzz|Function|
 |15.|How do you connect the external speakers to the robot?|Bluetooth|Function|
-|16.| Should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
+|16.|  How should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
 
 
 
@@ -55,7 +55,7 @@ Design the robot musician such that it should  play music for longer time,it sho
 Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should play piano and some particular tunes for 2-3 minutes. It's cost should not increase Rs.5000 and it should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 kgs. It should play only 3-4 number of tunes.
 
 ### version 1.3
-Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly. It's cost should not increase Rs.5000 and it should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be upto 3 kgs. It should play only 3-4 number of tunes.Robot should be remote controlled.The external speakers should be connected with Bluetooth. It should play both classical and western music.It should play the next tune on its own. Red light blinks when battery is low,green light blinks when battery is full.
+Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly. It's cost should not increase Rs.5000 and it should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be upto 3 kgs. It should play only 3-4 number of tunes.Robot should be remote controlled.The external speakers should be connected with Bluetooth. It should play both classical and western music.It should indicate the completion of playlist by buzzer. Red light blinks when battery is low,green light blinks when battery is full.
 
  
 
