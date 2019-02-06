@@ -11,21 +11,21 @@ Designers:
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
 |1.|How much amount are you ready to spend?|It should be affordable.|Objective|
-|2.|Should it be Portable?|Yes, it should be portable.|Objective|
+|2.|What should be the physical status of the robot?|It should be portable.|Objective|
 |3.|How long you want the music to be played ?|Long lasting|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
 |5.|Which instrument should it play?|It should play Piano.|Constraint|
-|6.|What should be the minimum size of the robot?|8 X 6 X 10 inches|Constraint| 
+|6.|What should be the dimensions of the robot?|8 X 6 X 10 inches|Constraint| 
 |7.|Do you want the robot to play only particular tune?|yes|Constraint|
 |8.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
 |9.|what is the power source for the robot?|Battery|Constraint|
 |10.|How many number of tunes you want the robot to play?|3-4|constraint|
 |11.|How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
 |12.|Which type of music do you need?|classical and western musics.|Function|
-|13.|Do you want your robot to be remote controlled?|Yes|Function|
-|14.|Do you want your robot to change the songs on its own?|Yes|Function|
+|13.| How do you want your robot to be controlled?|Remote controlled|Function|
+|14.| How do you want your robot to change the songs ?|Automatically|Function|
 |15.|How do you connect the external speakers to the robot?|Bluetooth|Function|
-|16.| Should it indicate the battery status?|red light blinks when battery is low,green light blinks when battery is full|Function|
+|16.| Should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
 
 
 
@@ -52,8 +52,7 @@ Designers:
 Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.
 
 ### version 1.2
-Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should play piano and some particular tunes for 2-3 minutes. It's cost should not increase Rs.5000 and it should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 kgs.
-It should play only 3-4 number of tunes.
+Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should play piano and some particular tunes for 2-3 minutes. It's cost should not increase Rs.5000 and it should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 kgs. It should play only 3-4 number of tunes.
 
 ### version 1.3
 Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly. It's cost should not increase Rs.5000 and it should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be upto 3 kgs. It should play only 3-4 number of tunes.Robot should be remote controlled.The external speakers should be connected with Bluetooth. It should play both classical and western music.It should play the next tune on its own. Red light blinks when battery is low,green light blinks when battery is full.
