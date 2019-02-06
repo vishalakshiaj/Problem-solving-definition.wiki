@@ -10,37 +10,41 @@ Designers:
 
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
-|1.| How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
-|2.|Which instrument should it play?|It should play Piano.|Constraint|
-|3.|What should be the minimum size of the robot?|8 X 6 X 10 inches|Constraint| 
-|4.|Do you want the robot to play only particular tune?|yes|Constraint|
+|1.|How much amount are you ready to spend?|It should be affordable.|Objective|
+|2.|Should it be Portable?|Yes, it should be portable.|Objective|
+|3.|How long you want the music to be played ?|Long lasting|Objective|
+|4.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
+|5.|Which instrument should it play?|It should play Piano.|Constraint|
+|6.|What should be the minimum size of the robot?|8 X 6 X 10 inches|Constraint| 
+|7.|Do you want the robot to play only particular tune?|yes|Constraint|
+|8.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
 |5.|Which type of music do you need?|classical and western musics.|Function|
 |6.|Do you want your robot to be remote controlled?|Yes|Function|
-|7.|Should it be Portable?|Yes, it should be portable.|Objective|
-|8.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
+|7.|what is the power source for the robot?|Battery|Constraint|
 |9.|Do you want your robot to change the songs on its own?|Yes|Function|
 |10.|How do you connect the external speakers to the robot?|Bluetooth|Function|
 |11.| Should it indicate the battery status?|red light blinks when battery is low,green light blinks when battery is full|Function|
-|12.|what is the power source for the robot?|Battery|Constraint|
-|13.|How long you want the music to be played ?|Long lasting|Objective|
-|14.|How many number of tunes you want the robot to play?|3-4|constraint|
-|15.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
-|16.|How much amount are you ready to spend?|It should be affordable.|Objective|
+
+|13.|14.|How many number of tunes you want the robot to play?|3-4|constraint|
+|15.|
+|16.|
+How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
+|
 
 ### Pair-wise Comparison Chart
 
 |Objective|Low cost|Portable|Duration of music|User friendly|Score|
 |---------|--------|--------|-----------------|-------------|-----|
 |Low cost|***|1|0|1|2|
-|Portable|0|***|0|1|1|
+|Portable|0|***|0|0|0|
 |Duration of music|1|1|***|1|3|
-|User friendly|0|0|0|***|0|
+|User friendly|0|1|0|***|1|
 
 ### Objective Ranking 
 1. Duration of music.
 1. Low cost.
+1. It should be user friendly
 1. Portable robot musician.
-1. It should be user friendly.
 
 
 
