@@ -17,7 +17,7 @@ Designers:
 |5.|Which type of music do you need?|classical and western musics.|Objective|
 |6.|Do you want your robot to be remote controlled?|Yes|Function|
 |7.|Should it be Portable?|Yes, it should be portable.|Function|
-|8.|Do you personal use or professional use?|Personal use|Objective|
+|8.|Do you want it for personal use or professional use?|Personal use|Objective|
 |9.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
 |10.|Do you want your robot to change the songs on its own?|Yes|Function|
 |11.|How do you connect the external speakers to the robot?|Bluetooth|Function|
