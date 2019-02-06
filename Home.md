@@ -23,7 +23,7 @@ Designers:
 |11.|How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
 |12.|Which type of music do you need?|classical and western musics.|Function|
 |13.| How do you want your robot to be controlled?|Remote controlled|Function|
-|14.| How should it indicate the completion of playlist?|Buzz|Function|
+|14.| How should it indicate the completion of playlist?|Buzzer|Function|
 |15.|How do you connect the external speakers to the robot?|Bluetooth|Function|
 |16.|  How should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
 
