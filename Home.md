@@ -24,7 +24,7 @@ Designers:
 |12.|what is the power source for the robot?|Battery|Constraint|
 |13.|How long you want the music to be played ?|Long lasting|Objective|
 |14.|How many number of tunes you want the robot to play?|3-4|constraint|
-|15.|Should it be user friendly?|It should be user friendly|Objective|
+|15.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
 
 ### Pair-wise Comparison Chart
 |Objective|Portable|Duration of music|User friendly|Score|
