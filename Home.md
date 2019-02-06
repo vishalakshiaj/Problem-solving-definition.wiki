@@ -22,10 +22,9 @@ Designers:
 |10.|Do you want your robot to change the songs on its own?|Yes|Function|
 |11.|How do you connect the external speakers to the robot?|Bluetooth|Function|
 |12.| Should it indicate the battery status?|red light blinks when battery is low,green light blinks when battery is full|Function|
-
 |13.|what is the power source for the robot?|Battery|Objective|
 |14.|How long you want the music to be played ?|2-3 minutes|Objective|
-15.|How many number of tunes you want the robot to play?|3-4|constraint|
+|15.|How many number of tunes you want the robot to play?|3-4|constraint|
 
 ### Pair-wise Comparison Chart
 |Objective|Musical Instrument|Duration of music|Particular music|Score|
