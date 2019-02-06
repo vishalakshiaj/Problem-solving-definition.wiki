@@ -30,7 +30,7 @@ Designers:
 ### Pair-wise Comparison Chart
 
 |Objective|Low cost|Portable|Duration of music|User friendly|Score|
-|-----|-----|----|----|---|
+|---------|--------|--------|-----------------|-------------|-----|
 |Low cost|***|1|0|1|2|
 |Portable|0|***|0|1|1|
 |Duration of music|1|1|***|1|3|
