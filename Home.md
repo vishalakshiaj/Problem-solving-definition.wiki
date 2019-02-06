@@ -13,18 +13,19 @@ Designers:
 |1.| How much does the Robot Musician cost?|The Robot Musician should not cost more than Rs.5000.|Constraint|
 |2.|Which instrument should it play?|It should play Piano.|Objective|
 |3.|What should be the minimum size of the robot?|8 X 6 X 10 inches|Constraint| 
-|4.|Do you want the robot to play only particular tune?|yes|Objective|
-|5.|Which type of music do you need?|classical and western musics.|Objective|
+|4.|Do you want the robot to play only particular tune?|yes|Constraint|
+|5.|Which type of music do you need?|classical and western musics.|Function|
 |6.|Do you want your robot to be remote controlled?|Yes|Function|
-|7.|Should it be Portable?|Yes, it should be portable.|Function|
-|8.|Do you want it for personal use or professional use?|Personal use|Objective|
+|7.|Should it be Portable?|Yes, it should be portable.|Objective|
+|8.|Do you want it for personal use or professional use?|Personal use|Function|
 |9.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
 |10.|Do you want your robot to change the songs on its own?|Yes|Function|
 |11.|How do you connect the external speakers to the robot?|Bluetooth|Function|
 |12.| Should it indicate the battery status?|red light blinks when battery is low,green light blinks when battery is full|Function|
-|13.|what is the power source for the robot?|Battery|Objective|
-|14.|How long you want the music to be played ?|2-3 minutes|Objective|
+|13.|what is the power source for the robot?|Battery|Constraint|
+|14.|How long you want the music to be played ?|2-3 minutes|Constraint|
 |15.|How many number of tunes you want the robot to play?|3-4|constraint|
+|16.|
 
 ### Pair-wise Comparison Chart
 |Objective|Musical Instrument|Duration of music|Particular music|Score|
