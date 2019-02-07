@@ -4,9 +4,9 @@
 For an upcoming event in KLETECH and also to meet the need of various music lovers there is a need for robot which can play musical instruments to entertain audience.
  
 Designers:
-1. Clients: Guide
+1. Clients: Shopkeeper
 
- 1. Users: Guide
+ 1. Users: Customers
 
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
