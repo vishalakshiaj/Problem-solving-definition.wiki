@@ -10,10 +10,10 @@ Designers:
 
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
-|1.| In which platform you are going to programme your robot?|Arduino |Objective|
+|1.| ?||Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
 |3.|How do you want your robot to entertain you?| By Good music|Objective|
-|4.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
+|4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
 |5.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
 |6.|Which instrument you want your robot to play?|Piano|Constraint|
 |7.|What should be the minimum weight?|3 Kgs.|Constraint|
