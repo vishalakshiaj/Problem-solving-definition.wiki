@@ -10,20 +10,20 @@ Designers:
 
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
-|1.| What is the platform   ?|Arduino |Objective|
+|1.| In which platform you are going to programme your robot?|Arduino |Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
 |3.|How do you want your robot to entertain you?| By Good music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
 |5.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
 |6.|Which instrument you want your robot to play?|Piano|Constraint|
 |7.|What should be the minimum weight?|3 Kgs.|Constraint|
-|8.|what is the power source for the robot?|Electricity|Constraint|
-|9.|How must should it cost?|It should not cross Rs.5000.|constraint|
+|8.|How must should it cost?|It should not cross Rs.5000.|Constraint|
+|9.| What kind of piano do you want to use?|Piano App|Constraint|
+
 |10.|Which type of music do you need?|classical and western musics.|Function|
-|13.| How do you want your robot to be controlled?|Remote controlled|Function|
-|14.| What kind of piano do you want to use?|Piano App|Constraint|
-|15.|W
-|16.| How many number of fingers you want your robot to play piano?|3|Function|
+|11.| How do you want your robot to be controlled?|Remote controlled|Function|
+
+|12.| How many number of fingers you want your robot to play piano?|3|Function|
 
 
 
