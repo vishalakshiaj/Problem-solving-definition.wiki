@@ -10,28 +10,26 @@ Designers:
 
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
-|1.|How many instruments should the robot play?|Multiple instruments |Objective|
+|1.| What is the platform   ?|Arduino |Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
-|3.|How long you want the music to be played ?|Long lasting|Objective|
+|3.|How do you want your robot to entertain you?| By Good music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be user friendly|Objective|
-|5.|What should be the dimensions of the robot?|8 X 6 X 10 inches|Constraint| 
-|6.|Do you want the robot to play only particular tune?|yes|Constraint|
-|7.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
-|8.|what is the power source for the robot?|Battery|Constraint|
-|9.|How many number of tunes you want the robot to play?|3-4|Constraint|
-|10.|For what duration a particular tune should be played?|2-3 minutes|Constraint|
-|11.|How must should it cost?|It should not cross Rs.5000.|constraint|
-|12.|Which type of music do you need?|classical and western musics.|Function|
+|5.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
+|6.|Which instrument you want your robot to play?|Piano|Constraint|
+|7.|What should be the minimum weight?|3 Kgs.|Constraint|
+|8.|what is the power source for the robot?|Electricity|Constraint|
+|9.|How must should it cost?|It should not cross Rs.5000.|constraint|
+|10.|Which type of music do you need?|classical and western musics.|Function|
 |13.| How do you want your robot to be controlled?|Remote controlled|Function|
-|14.| How should it indicate the completion of playlist?|Buzzer|Function|
-|15.|How do you connect the external speakers to the robot?|Bluetooth|Function|
-|16.|  How should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
+|14.| What kind of piano do you want to use?|Piano App|Constraint|
+|15.|W
+|16.| How many number of fingers you want your robot to play piano?|3|Function|
 
 
 
 ### Pair-wise Comparison Chart
 
-|Objective|Multiple instruments|Portable|Duration of music|User friendly|Score|
+|Objective||Portable||User friendly|Score|
 |---------|--------|--------|-----------------|-------------|-----|
 |Multiple instruments|***|1|0|1|2|
 |Portable|0|***|0|0|0|
