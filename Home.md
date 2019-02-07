@@ -10,7 +10,7 @@ Designers:
 
 |sl.no|Questions|Answers|objective/constraint/function/|
 |----|------|----|-----|
-|1.| ?||Objective|
+|1.|What should be the source for the musical bot to play the music?|Mobile application|Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
 |3.|How do you want your robot to entertain you?| By Good music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
@@ -22,8 +22,8 @@ Designers:
 
 |10.|Which type of music do you need?|classical and western musics.|Function|
 |11.| How do you want your robot to be controlled?|Remote controlled|Function|
-
-|12.| How many number of fingers you want your robot to play piano?|3|Function|
+|12.|
+|13.| How many number of fingers you want your robot to play piano?|3|Function|
 
 
 
