@@ -31,15 +31,18 @@ Designers:
 
 ### Pair-wise Comparison Chart
 
+
 |Objective||Portable|Number of songs|User friendly|Quality of music|Score|
 |---------|--------|--------|-----------------|-------------|-----|
 |Portable|***|0|1|0|1|
 |Number of songs|0|***|1|1|2|
 |User friendly|0|0|***|0|0|
-|Quality of music|1|1|1|***|3
+|Quality of music|1|1|1|***|3|
 
 
-### Objective Ranking 
+### Objective Ranking
+
+ 
 1.Quality of music
 1.Number of songs
 1.Portable
