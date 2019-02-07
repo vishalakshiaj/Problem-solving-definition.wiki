@@ -32,7 +32,7 @@ Designers:
 ### Pair-wise Comparison Chart
 
 
-|Objective||Portable|Number of songs|User friendly|Quality of music|Score|
+|Objective|Portable|Number of songs|User friendly|Quality of music|Score|
 |---------|--------|----------------|-----------------|-------------|-----|
 |Portable|***|0|1|0|1|
 |Number of songs|0|***|1|1|2|
