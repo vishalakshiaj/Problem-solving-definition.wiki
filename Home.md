@@ -12,7 +12,7 @@ Designers:
 |-----|---------|-------|------------------------------|
 |1.|What should be the source for the musical bot to play the music?|Mobile application|Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
-|3.|How do you want your robot to entertain you?| By playing good music|Objective|
+|3.|How do you want your robot to entertain you?| By playing high quality music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
 |5.|How many songs do you want the musical bot to play?|As many songs as the user wants.|Objective|
 |6.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or IOS)|Objective|
@@ -20,10 +20,12 @@ Designers:
 |8.|Which instrument you want your robot to play?|Piano|Constraint|
 |9.|What should be the minimum weight?|3 Kg.|Constraint|
 |10.|How must should it cost?|It should not cross Rs.5000.|Constraint|
-|11.| What kind of piano do you want to use?|Piano App|Constraint|
-|12.|Which type of music do you need?|classical and western musics.|Function|
+|11.| How many number of fingers you want your robot to play piano?|3|Constraint|
 |13.| How do you want your robot to be controlled?|Remote controlled|Function|
-|14.| How many number of fingers you want your robot to play piano?|3|Function|
+|14.|How do you want the robot to change the music after completion? |Automatically|Function|
+|15.|Do you want an option to suffle the music in the given play playlist?|Yes|Function|
+|16.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
+|17.|
 
 
 
