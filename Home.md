@@ -21,41 +21,44 @@ Designers:
 |9.|What should be the minimum weight?|3 Kg.|Constraint|
 |10.|How must should it cost?|It should not cross Rs.5000.|Constraint|
 |11.| How many number of fingers you want your robot to play piano?|3|Constraint|
-|13.| How do you want your robot to be controlled?|Remote controlled|Function|
-|14.|How do you want the robot to change the music after completion? |Automatically|Function|
-|15.|Do you want an option to suffle the music in the given play playlist?|Yes|Function|
-|16.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
-|17.|
+|12.| How do you want your robot to be controlled?|Remote controlled|Function|
+|13.|How do you want the robot to change the music after completion? |Automatically|Function|
+|14.|Do you want an option to suffle the music in the given play playlist?|Yes|Function|
+|15.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
+|16.|Do you want an option to repeat one any music?|Yes|Function|
 
 
 
 ### Pair-wise Comparison Chart
 
-|Objective||Portable||User friendly|Score|
+|Objective||Portable|Number of songs|User friendly|Quality of music|Score|
 |---------|--------|--------|-----------------|-------------|-----|
-|Multiple instruments|***|1|0|1|2|
-|Portable|0|***|0|0|0|
-|Duration of music|1|1|***|1|3|
-|User friendly|0|1|0|***|1|
+|Portable|***|0|1|0|1|
+|Number of songs|0|***|1|1|2|
+|User friendly|0|0|***|0|0|
+|Quality of music|1|1|1|***|3
+
 
 ### Objective Ranking 
-1. Duration of music.
-1. Multiple instruments.
-1. It should be user friendly
-1. Portable robot musician.
+1.Quality of music
+1.Number of songs
+1.Portable
+1.User friendly
 
 
 
 
 ## Problem definition statements 
 ### version 1.1
-Design the robot musician such that it should  play music for longer time,it should be portable ,play multiple instruments and user friendly.
+Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly .
 
 ### version 1.2
-Design the robot musician such that it should  play music for longer time,it should be portable,play multiple instruments  and user friendly.It should play particular tunes for 2-3 minutes. It should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 Kgs. It should play only 3-4 number of tunes.The cost of the robot should not exceed Rs.5000.
+Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly.The dimensions of the robot should be 8 X 4 X 6 inches, it robot should play Piano,the minimum weight of the robot should be 3 Kg,It should not cost more than Rs.5000,it should play using 3 fingers.
+
 
 ### version 1.3
-Design the robot musician such that it should  play music for longer time,it should be portable,play multiple instruments and user friendly.It should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 Kgs. It should play only 3-4 number of tunes.The cost of the robot should not exceed Rs.5000.Robot should be remote controlled.The external speakers should be connected with Bluetooth. It should play both classical and western music.It should indicate the completion of playlist by buzzer. The status of battery is indicated by red light when battery is low,and green light when it is completely charged.
+Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly.The dimensions of the robot should be 8 X 4 X 6 inches, it robot should play Piano,the minimum weight of the robot should be 3 Kg,It should not cost more than Rs.5000,it should play using 3 fingers.The robot should be Remote controlled,it should change the musical tune automatically after completion,it should provide an option to shuffle the musical tunes in the given play playlist,the minimum time duration for one tune should be at least 4-5 minutes,it should provide an option to repeat musical tune.
+
 
  
 
