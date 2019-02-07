@@ -1,7 +1,7 @@
 # Problem Solving Definition
 ## Robot Musician
 ### Need Statement: 
-For an upcoming event in KLETECH there is need for robot which can play musical instruments to entertain audience.
+For an upcoming event in KLETECH and also to meet the need of various music lovers there is a need for robot which can play musical instruments to entertain audience.
  
 Designers:
 1. Clients: Guide
