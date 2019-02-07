@@ -60,7 +60,7 @@ Design the robot musician in such a way that it should play high quality of musi
 
 
 ### version 1.3
-Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly.The dimensions of the robot should be 8 X 4 X 6 inches, it robot should play Piano,the minimum weight of the robot should be 3 Kg,It should not cost more than Rs.5000,it should play using 3 fingers.The robot should be Remote controlled,it should change the musical tune automatically after completion,it should provide an option to shuffle the musical tunes in the given play playlist,the minimum time duration for one tune should be at least 4-5 minutes,it should provide an option to repeat musical tune.
+Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly.The dimensions of the robot should be 8 X 4 X 6 inches, it robot should play Piano,the minimum weight of the robot should be 3 Kg,It should not cost more than Rs.5000,it should play using 3 fingers.The robot should be Remote controlled,it should change the musical tune automatically after completion,it should provide an option to shuffle the musical tunes in the given playlist,the minimum time duration for one tune should be at least 4-5 minutes,it should provide an option to repeat musical tune.
 
 
  
