@@ -19,12 +19,13 @@ Designers:
 |7.|Do you want the robot to play only particular tune?|yes|Constraint|
 |8.|What should be the minimum weight?|It should not cross 3 Kgs.|Constraint|
 |9.|what is the power source for the robot?|Battery|Constraint|
-|10.|How many number of tunes you want the robot to play?|3-4|constraint|
-|11.|Which type of music do you need?|classical and western musics.|Function|
-|12.| How do you want your robot to be controlled?|Remote controlled|Function|
-|13.| How should it indicate the completion of playlist?|Buzzer|Function|
-|14.|How do you connect the external speakers to the robot?|Bluetooth|Function|
-|15.|  How should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
+|10.|How many number of tunes you want the robot to play?|3-4|Constraint|
+|11.|For what duration a particular tune should be played?|2-3 minutes|Constraint|
+|12.|Which type of music do you need?|classical and western musics.|Function|
+|13.| How do you want your robot to be controlled?|Remote controlled|Function|
+|14.| How should it indicate the completion of playlist?|Buzzer|Function|
+|15.|How do you connect the external speakers to the robot?|Bluetooth|Function|
+|16.|  How should it indicate the battery status?|Red light blinks when battery is low and green light blinks when battery is full|Function|
 
 
 
