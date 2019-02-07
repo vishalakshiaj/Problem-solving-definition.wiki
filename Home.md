@@ -9,21 +9,21 @@ Designers:
  1. Users: Customers
 
 |sl.no|Questions|Answers|objective/constraint/function/|
-|----|------|----|-----|
+|-----|---------|-------|------------------------------|
 |1.|What should be the source for the musical bot to play the music?|Mobile application|Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
-|3.|How do you want your robot to entertain you?| By Good music|Objective|
+|3.|How do you want your robot to entertain you?| By playing good music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
-|5.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
-|6.|Which instrument you want your robot to play?|Piano|Constraint|
-|7.|What should be the minimum weight?|3 Kgs.|Constraint|
-|8.|How must should it cost?|It should not cross Rs.5000.|Constraint|
-|9.| What kind of piano do you want to use?|Piano App|Constraint|
-
-|10.|Which type of music do you need?|classical and western musics.|Function|
-|11.| How do you want your robot to be controlled?|Remote controlled|Function|
-|12.|
-|13.| How many number of fingers you want your robot to play piano?|3|Function|
+|5.|How many songs do you want the musical bot to play?|As many songs as the user wants.|Objective|
+|6.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or IOS)|Objective|
+|7.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
+|8.|Which instrument you want your robot to play?|Piano|Constraint|
+|9.|What should be the minimum weight?|3 Kg.|Constraint|
+|10.|How must should it cost?|It should not cross Rs.5000.|Constraint|
+|11.| What kind of piano do you want to use?|Piano App|Constraint|
+|12.|Which type of music do you need?|classical and western musics.|Function|
+|13.| How do you want your robot to be controlled?|Remote controlled|Function|
+|14.| How many number of fingers you want your robot to play piano?|3|Function|
 
 
 
