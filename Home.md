@@ -51,10 +51,10 @@ Designers:
 Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.
 
 ### version 1.2
-Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should play piano and some particular tunes for 2-3 minutes. It should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 kgs. It should play only 3-4 number of tunes.
+Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should play piano and some particular tunes for 2-3 minutes. It should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 Kgs. It should play only 3-4 number of tunes.
 
 ### version 1.3
-Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be upto 3 kgs. It should play only 3-4 number of tunes.Robot should be remote controlled.The external speakers should be connected with Bluetooth. It should play both classical and western music.It should indicate the completion of playlist by buzzer. Red light blinks when battery is low,green light blinks when battery is full.
+Design the robot musician such that it should  play music for longer time,it should be of low cost, portable and user friendly.It should not cross 8 X 6 X 10 inches size. The weight of the robot musician should be up to 3 Kgs. It should play only 3-4 number of tunes.Robot should be remote controlled.The external speakers should be connected with Bluetooth. It should play both classical and western music.It should indicate the completion of playlist by buzzer. The status of battery is indicated by red light when battery is low,and green light when it is completely charged.
 
  
 
