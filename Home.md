@@ -8,7 +8,7 @@ Designers:
 
  1. Users: Customers
 
-|sl.no|Questions|Answers|objective/constraint/function/|
+|Sl.no|Questions|Answers|objective/constraint/function/|
 |-----|---------|-------|------------------------------|
 |1.|What should be the source for the musical bot to play the music?|Mobile application|Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
@@ -23,9 +23,9 @@ Designers:
 |11.| How many number of fingers you want your robot to play piano?|3|Constraint|
 |12.| How do you want your robot to be controlled?|Remote controlled|Function|
 |13.|How do you want the robot to change the music after completion? |Automatically|Function|
-|14.|Do you want an option to suffle the music in the given play playlist?|Yes|Function|
+|14.|Do you want an option to shuffle the music in the given play playlist?|Yes|Function|
 |15.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
-|16.|Do you want an option to repeat one any music?|Yes|Function|
+|16.|Do you want an option to repeat any music?|Yes|Function|
 
 
 
@@ -34,9 +34,9 @@ Designers:
 
 |Objective|Portable|Number of songs|User friendly|Quality of music|Score|
 |---------|--------|----------------|-----------------|-------------|-----|
-|Portable|***|0|1|0|1|
+|Portable|***|0|0|0|0|
 |Number of songs|0|***|1|1|2|
-|User friendly|0|0|***|0|0|
+|User friendly|1|0|***|0|1|
 |Quality of music|1|1|1|***|3|
 
 
@@ -45,8 +45,8 @@ Designers:
  
 1. Quality of music.
 1. Number of songs.
-1. Portable.
 1. User friendly.
+1. Portable.
 
 
 
