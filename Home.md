@@ -8,7 +8,7 @@ Designers:
 
  1. Users: Customers
 
-|Sl.no|Questions|Answers|objective/constraint/function/|
+|Sl.no|Questions|Answers|objective/constraint/function|
 |-----|---------|-------|------------------------------|
 |1.|What should be the source for the musical bot to play the music?|Mobile application|Objective|
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
