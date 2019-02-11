@@ -32,19 +32,17 @@ Designers:
 ### Pair-wise Comparison Chart
 
 
-|Objective|Portable|Number of songs|User friendly|Quality of music|Score|
-|---------|--------|----------------|-----------------|-------------|-----|
-|Portable|***|0|0|0|0|
-|Number of songs|0|***|1|1|2|
-|User friendly|1|0|***|0|1|
-|Quality of music|1|1|1|***|3|
+|Objective|Portable|User friendly|Quality of music|Score|
+|---------|--------|-----------------|-------------|-----|
+|Portable|***|0|0|0|
+|User friendly|0|***|1|1|
+|Quality of music|1|1|***|2|
 
 
 ### Objective Ranking
 
  
 1. Quality of music.
-1. Number of songs.
 1. User friendly.
 1. Portable.
 
@@ -53,10 +51,21 @@ Designers:
 
 ## Problem definition statements 
 ### version 1.1
-Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly .
+Design the robot musician in such a way that
+1. It should play high quality of music.
+1. It should be user friendly . 
+1. It should be portable  .
 
 ### version 1.2
-Design the robot musician in such a way that it should play high quality of music,it should  play as many musical tunes as possible,it should be portable and user friendly.The dimensions of the robot should be 8 X 4 X 6 inches, it robot should play Piano,the minimum weight of the robot should be 3 Kg,It should not cost more than Rs.5000,it should play using 3 fingers.
+Design the robot musician in such a way that 
+1. It should play high quality.
+1. It should be user friendly and portable.
+1. The dimensions of the robot should be 8 X 4 X 6 inches. 
+1. It robot should play Piano.
+1. The minimum weight of the robot should be 3 Kg.
+1. It should not cost more than Rs.5000.
+1. It should play using 3 fingers.
+
 
 
 ### version 1.3
