@@ -14,18 +14,17 @@ Designers:
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
 |3.|How do you want your robot to entertain you?| By playing high quality music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
-|5.|How many songs do you want the musical bot to play?|As many songs as the user wants.|Objective|
-|6.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or i OS)|Objective|
-|7.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
-|8.|Which instrument you want your robot to play?|Piano|Constraint|
-|9.|What should be the minimum weight?|3 Kg.|Constraint|
-|10.|How must should it cost?|It should not cross Rs.5000.|Constraint|
-|11.| How many number of fingers you want your robot to play piano?|3|Constraint|
-|12.| How do you want your robot to be controlled?|Remote controlled|Function|
-|13.|How do you want the robot to change the music after completion? |Automatically|Function|
-|14.|Do you want an option to shuffle the music in the given play playlist?|Yes|Function|
-|15.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
-|16.|Do you want an option to repeat any music?|Yes|Function|
+|5.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or i OS)|Objective|
+|6.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
+|7.|Which instrument you want your robot to play?|Piano|Constraint|
+|8.|What should be the minimum weight?|3 Kg.|Constraint|
+|9.|How must should it cost?|It should not cross Rs.5000.|Constraint|
+|10.| How many number of fingers you want your robot to play piano?|3|Constraint|
+|11.| How do you want your robot to be controlled?|Remote controlled|Function|
+|12.|How do you want the robot to change the music after completion? |Automatically|Function|
+|13.|Do you want an option to shuffle the music in the given play playlist?|Yes|Function|
+|14.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
+|15.|Do you want an option to repeat any music?|Yes|Function|
 
 
 
