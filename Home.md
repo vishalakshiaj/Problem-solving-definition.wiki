@@ -15,7 +15,7 @@ Designers:
 |3.|How do you want your robot to entertain you?| By playing high quality music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
 |5.|How many songs do you want the musical bot to play?|As many songs as the user wants.|Objective|
-|6.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or IOS)|Objective|
+|6.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or i OS)|Objective|
 |7.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
 |8.|Which instrument you want your robot to play?|Piano|Constraint|
 |9.|What should be the minimum weight?|3 Kg.|Constraint|
@@ -77,6 +77,7 @@ Design the robot musician in such a way that
 1. The minimum weight of the robot should be 3 Kg.
 1. It should not cost more than Rs.5000.
 1. It should play using 3 fingers.
+
 1. The robot should be Remote controlled,
 1. It should change the musical tune automatically after completion.
 1. It should provide an option to shuffle the musical tunes in the given playlist.
