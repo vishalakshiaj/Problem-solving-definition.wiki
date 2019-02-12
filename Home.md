@@ -47,6 +47,28 @@ Designers:
 1. Support to iOS and Android.
 1. Portable.
 
+### Identify the Objectives:
+1. It should Support the different Operating system(iOS and Android)
+1. It should use mobile piano application to play the music.
+1. It should provide a good quality of music.
+1. It should be user friendly.
+1. It should be portable.
+
+### Identify the Constraints:
+1. The dimensions of the robot should be 8 X 4 X 6 inches.
+1. The robot should play piano.
+1. It should not cross Rs.5000.
+1. Its weight should not cross 3 kg.
+1. The robot should use 3 fingers to play the piano.
+
+### Identify the Functions.
+1. Robot should be remote controlled.
+1. It should play the music one after the other.
+1. An option to shuffle the music is included.
+1. It should play a tune for atleast 4-5 minutes.
+1. It must include an option to repeat any song if needed.
+
+ 
 
 
 
