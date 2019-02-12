@@ -31,11 +31,12 @@ Designers:
 ### Pair-wise Comparison Chart
 
 
-|Objective|Portable|User friendly|Quality of music|Score|
-|---------|--------|-----------------|-------------|-----|
-|Portable|***|0|0|0|
-|User friendly|0|***|1|1|
-|Quality of music|1|1|***|2|
+|Objective|Portable|User friendly|Quality of music|Support to iOS and Android|Score|
+|---------|--------|-----------------|-------------|-------------------------|------|
+|Portable|***|0|0|0|0|
+|User friendly|0|***|1|1|2|
+|Quality of music|1|1|***|1|3|
+|Support to iOS and Android|0|1|0|***|1|
 
 
 ### Objective Ranking
@@ -43,6 +44,7 @@ Designers:
  
 1. Quality of music.
 1. User friendly.
+1. Support to iOS and Android.
 1. Portable.
 
 
