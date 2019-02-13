@@ -19,7 +19,7 @@ Designers:
 |7.|Which instrument you want your robot to play?|Piano|Constraint|
 |8.|What should be the minimum weight?|3 Kg.|Constraint|
 |9.|How must should it cost?|It should not cross Rs.5000.|Constraint|
-|10.| How many number of fingers you want your robot to play piano?|3|Constraint|
+|10.| How many fingers do you want your robot to have to play piano?|3|Constraint|
 |11.| How do you want your robot to be controlled?|Remote controlled|Function|
 |12.|How do you want the robot to change the music after completion? |Automatically|Function|
 |13.|Do you want an option to shuffle the music in the given play playlist?|Yes|Function|
