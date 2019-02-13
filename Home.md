@@ -14,7 +14,7 @@ Designers:
 |2.|What should be the physical status of the robot?|It should be portable.|Objective|
 |3.|How do you want your robot to entertain you?| By playing high quality music|Objective|
 |4.|How should be the operating mechanism of the robot?|It should be easy to use.|Objective|
-|5.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or i OS)|Objective|
+|5.|what kind of mobile should the musical bot be compatible?|All kinds of mobiles(Android or iOS)|Objective|
 |6.|What should be the dimensions of the robot?|8 X 4 X 6 inches|Constraint| 
 |7.|Which instrument you want your robot to play?|Piano|Constraint|
 |8.|What should be the minimum weight?|3 Kg.|Constraint|
