@@ -23,7 +23,7 @@ Designers:
 |11.| How do you want your robot to be controlled?|Remote controlled|Function|
 |12.|How do you want the robot to change the music after completion? |Automatically|Function|
 |13.|Do you want an option to shuffle the music in the given play playlist?|Yes|Function|
-|14.|What should be the time duration for one tune?|It should play minimum 4-5 minutes.|Function| 
+|14.|In what way the arms and fingers of the robot move?|Vertical movement of finger and horizontal movement of arms.|Function| 
 |15.|Do you want an option to repeat any music?|Yes|Function|
 
 
@@ -65,7 +65,7 @@ Designers:
 1. Robot should be remote controlled.
 1. It should play the music one after the other.
 1. An option to shuffle the music is included.
-1. It should play a tune for atleast 4-5 minutes.
+1. Vertical movement of finger and horizontal movement of arms.
 1. It must include an option to repeat any song if needed.
 
  
@@ -82,7 +82,7 @@ Design the robot musician in such a way that it should play high quality of musi
 
 
 ### Problem definition Version 1.3
-Design the robot musician in such a way that it should play high quality of music,support to all types of Operating system(iOS and Android),user friendly and portable.The dimensions of the robot should be 8 X 4 X 6 inches.It robot should play Piano.The minimum weight of the robot should be 3 Kg and should not cost more than Rs.5000.It should play using 3 fingers.The robot should be Remote controlled,should change the musical tune automatically after completion.It should provide an option to shuffle the musical tunes in the given playlist.The minimum time duration for one tune should be at least 4-5 minutes.It should provide an option to repeat musical tune.
+Design the robot musician in such a way that it should play high quality of music,support to all types of Operating system(iOS and Android),user friendly and portable.The dimensions of the robot should be 8 X 4 X 6 inches.It robot should play Piano.The minimum weight of the robot should be 3 Kg and should not cost more than Rs.5000.It should play using 3 fingers.The robot should be Remote controlled,should change the musical tune automatically after completion.It should provide an option to shuffle the musical tunes in the given playlist.Vertical movement of finger and horizontal movement of arms.It should provide an option to repeat musical tune.
 
 
  
